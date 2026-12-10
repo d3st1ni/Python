@@ -1,0 +1,10 @@
+{
+    // Commit with no staged files = commit all changes (no "stage all?" prompt)
+    "git.enableSmartCommit": true,
+    // After each commit, sync (pull + push) to GitHub automatically
+    "git.postCommitCommand": "sync",
+    // Don't ask for confirmation before syncing
+    "git.confirmSync": false,
+    // Check GitHub for new changes in the background
+    "git.autofetch": true
+}
